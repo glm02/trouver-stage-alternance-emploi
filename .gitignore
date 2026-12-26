@@ -1,0 +1,5 @@
+# Données réelles : jamais dans le dépôt
+*.local.*
+.env*
+/donnees/
+__pycache__/
